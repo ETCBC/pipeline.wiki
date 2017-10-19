@@ -1,3 +1,5 @@
+![pipeline](Images/pipeline.png)
+
 Just a quick jot down of the data logistics of the ETCBC.
 
 # BHSA
