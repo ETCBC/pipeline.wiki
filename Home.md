@@ -25,7 +25,7 @@ It contains the machinery to export the internal ETCBC data to the outside world
       * ketiv-qere
       * paragraphs
   * **tf** *per version*
-    * [Text-Fabric](https://github.com/Dans-labs/text-fabric) data files,
+    * [Text-Fabric](https://github.com/annotation/text-fabric) data files,
       as result from converting the source data to Text-Fabric by the programs
   * **shebanq** *per version*
     * MQL file for SHEBANQ, converted from the Text-Fabric data: this powers the query engine on SHEBANQ
@@ -67,7 +67,7 @@ Phonetic transcription of Hebrew, obtained by a combination of a rule based and 
   * **programs** *ipython notebooks*
     * `phono.ipynb`
   * **tf** *per version* (excluding 3, 4, 4b)
-    * [Text-Fabric](https://github.com/Dans-labs/text-fabric) data files, result from running `phono.ipynb`:
+    * [Text-Fabric](https://github.com/annotation/text-fabric) data files, result from running `phono.ipynb`:
       * `phono.tf` phonetic transcription
       * `phono_trailer.tf` interword material for the phonetic transcription
       * `otext@phono.tf` new text representation format, will be picked up by Text-Fabric when this data is loaded as a module.
@@ -84,7 +84,7 @@ Tested for many parameter choices.
   * **source**
     * `1QIsaa_an.txt`
   * **tf** *per version*
-    * [Text-Fabric](https://github.com/Dans-labs/text-fabric) data files, result from running `parallels.ipynb`:
+    * [Text-Fabric](https://github.com/annotation/text-fabric) data files, result from running `parallels.ipynb`:
       * `crossrefLCS.tf` parallels with the LCS method
       * `crossrefSET.tf` parallels with the SET method
       * `crossref.tf` parallels based on the average similarity of LCS and SET
@@ -104,7 +104,7 @@ Uses a rule-based systems, a.k.a. *flow charts*, by Janet Dyk.
   * **source** per version
     * blank and filled-in correction and enrichment sheets 
   * **tf** *per version*
-    * [Text-Fabric](https://github.com/Dans-labs/text-fabric) data files, result from running `enrich.ipynb` and `flowchart.ipynb`:
+    * [Text-Fabric](https://github.com/annotation/text-fabric) data files, result from running `enrich.ipynb` and `flowchart.ipynb`:
       * `sense.tf` sense assignments for Qal verbs according to the flow chart.
         See flow charts for individual verbs on the wiki.
       * *feature*`.tf` results of correction and enrichment
